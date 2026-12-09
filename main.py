@@ -8,12 +8,12 @@ The program is deterministic: every run writes the same bytes.
 
 import os
 
-# Locked v2 entry (R2 decider winner R2-01, 166 characters).
+# Locked v3 entry (R3 decider winner V-F, 176 characters).
 # One sentence, one upgrade, at most 180 characters.
 ENTRY = (
-    "Whisk one yolk with a tablespoon of mayo off the heat for 30 seconds "
-    "until the watery broth turns opaque and rich enough to leave a trail "
-    "on the spoon, like tonkotsu."
+    "Fry one egg in chicken fat until its edges crisp and sizzle, lay it "
+    "over the noodles so its runny yolk sauces them, and the kitchen "
+    "smells like roast chicken at a night market."
 )
 
 
