@@ -8,12 +8,12 @@ The program is deterministic: every run writes the same bytes.
 
 import os
 
-# Provisional v0 entry, replaced by the coordinator after the duel round.
+# Locked v1 entry (duel winner B2+, 179 characters).
 # One sentence, one upgrade, at most 180 characters.
 ENTRY = (
-    "Fry the seasoning in a spoon of hot oil until it foams and smells "
-    "toasted, then toss the noodles through it until every strand shines "
-    "with deep, savory, restaurant-rich flavor."
+    "Whisk a heaped spoonful of peanut butter with a ladle of hot broth, "
+    "stir it in for ten seconds, and the thin, salty soup turns nutty, "
+    "creamy and lip-coating, like dan dan noodles."
 )
 
 
